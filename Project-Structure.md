@@ -1,0 +1,1 @@
+[Picture to show the project structure]
