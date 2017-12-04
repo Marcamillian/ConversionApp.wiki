@@ -12,9 +12,9 @@ In previous projects I have used [browserify](https://www.npmjs.com/package/brow
 
 At the moment I am thinking of using an npm build script to transpile and copy my code into a separate distribution folder
 
-`/src
+/src 
     /server
     /client
 /dist
     /server
-    /public`
+    /public
