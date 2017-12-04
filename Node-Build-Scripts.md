@@ -13,8 +13,8 @@ In previous projects I have used [browserify](https://www.npmjs.com/package/brow
 At the moment I am thinking of using an npm build script to transpile and copy my code into a separate distribution folder
 
 * src
-*server
-*client
-*dist
-*server
-*public
+    * client
+    * server
+* dist
+    * server
+    * public
