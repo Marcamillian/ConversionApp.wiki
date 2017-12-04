@@ -1,0 +1,1 @@
+Just outlining some of my thoughts about the project split into various categories
