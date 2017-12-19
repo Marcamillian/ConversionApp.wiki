@@ -11,7 +11,7 @@ This was primarily with a view to separating out into modules in the future for 
 
 Below are the modules I have used and the functions they make public
 
-## DisplayHelper ##
+## displayHelper ##
 | function | Description |
 | :------- | :---------- |
 | showCurrSelect( buttonClicked, otherButtons) | Add the selected class to the currency select button and clear it from the other buttons (show which currency is selected |
@@ -38,6 +38,6 @@ Below are the modules I have used and the functions they make public
 ## serviceWorkerHelper ##
 | function | Description |
 | :------- | :---------- |
-| (workerLocation, updateUI, updateTriggerEl) | Constructor that makes the call to get the service worker file (based on workerLocation argument) and registers the service worker.<br>Listens for service worker status change and calls displayHelper.revealPopup on the provided updateUI element. <br>Sets click listener on the provided updateTriggerEl to reload the page and trigger the waiting service worker to take over. |
+| (workerLocation, updateUI, updateTriggerEl) | Constructor that makes the call to get the service worker file (based on workerLocation argument) and registers the service worker.<br><br>Listens for service worker status change and calls displayHelper.revealPopup on the provided updateUI element. <br><br>Sets click listener on the provided updateTriggerEl to reload the page and trigger the waiting service worker to take over. |
 
 ## 
