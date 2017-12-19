@@ -3,3 +3,5 @@
 ## Things to work on
 [Build Script](https://github.com/Marcamillian/ConversionApp/wiki/Node-Build-Scripts)
 ## Features to include
+Automatically adding sales tax
+Storing values for holiday spending tracking
