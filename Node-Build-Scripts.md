@@ -1,3 +1,10 @@
+Status : Planning
+
+Utilising build scripts could help me make the site compatible with browsers that haven't fully implemented ES6 (babel) and allow me to import modules in client code (browserify) for easier unit testing of my code.
+
+Currently I am looking at other elements of the app and will return to these notes at a later point. 
+
+
 # Browserify
 
 In previous projects I have used [browserify](https://www.npmjs.com/package/browserify)to use modules on node when building projects. This helped me to
