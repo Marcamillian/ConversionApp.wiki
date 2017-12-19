@@ -9,7 +9,7 @@ I have separated various pieces of my code into modules using the revealing modu
 
 This was primarily with a view to separating out into modules in the future for better unit testing and try to keep me focused on decoupled code.
 
-Below are the functions I have used and the functions they make public
+Below are the modules I have used and the functions they make public
 
 ## DisplayHelper ##
 | function | Description |
