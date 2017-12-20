@@ -31,3 +31,35 @@ Here I define the references to the DOM elements that I will be using to display
 |**pale orange button**|updateDismissButton | Dismiss the popup and keep using the currently working service worker|
 
  
+## Instantiate helpers ##
+The display, network and conversionHelpers don't require arguments - they are just instantiated.
+
+The serviceWorkerHelper requires 3 things
+- the path to the sw.js file
+- a reference to the element that is shown when a waiting service worker is detected
+- a reference to the element that will be clicked to trigger the update
+
+## Implementation specific functions ##
+
+I create a function ** currSelectCallback** that handles when the currency select buttons (yellow buttons in the above diagram) are clicked. 
+This function 
+- update the UI to show the checkmark next to the button in the currency select list
+- update the label (light blue h2 in above diagram) to show the new currency
+- update private curr variable (bottom or top) in the conversion helper to the newly clicked currency
+- get the values of the top and bottom currencies as per the internal private variables in the conversionHelper
+- update the currency input elements (pink input in above diagram) with these updated conversion values
+
+Call to get the new rates from the network helper *networkHelper.getRates()** which returns a promise. When this promise resolves
+- set the conversionHelpers internal list of conversionRates
+- Get the names of all the currencies from the retrieved rates JSON object.
+- Empty the list of currency buttons in the currency UI
+- Add new buttons to the currency select div (bright blue div above) representing the new currencies retrieved from the server. (adding a click event listener with the currSelectCallback defined above)
+- Update the list of array of currencyButtons (yellow buttons above)
+
+Add a click event listener to the button (light orange button) to dismiss the updatePopup (red div)
+
+Add keyup event listeners to the currency input boxes (pink above) so that the other box's contents are updated when a value is entered
+
+Add click event listeners to the currency dropdown buttons (purple img) to show the currency select buttons (bright blue div)
+
+
